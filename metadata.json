@@ -1,0 +1,6 @@
+{
+  "name": "FN Comp Hub",
+  "description": "Centro competitivo móvil de Fortnite: torneos, mapas, armas, botín, calculadora de puntos, analítica de mejora y HUD en partida offline-first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

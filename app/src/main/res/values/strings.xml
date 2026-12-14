@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">FN Comp Hub</string>
+    <string name="nav_tournaments">Torneos</string>
+    <string name="nav_calendar">Agenda</string>
+    <string name="nav_weapons">Armas</string>
+    <string name="nav_loot">Botín</string>
+    <string name="nav_results">Puntos</string>
+    <string name="nav_hud">HUD</string>
+    <string name="nav_data">Datos</string>
+    <string name="status_online">En línea</string>
+    <string name="status_offline">Offline</string>
+</resources>
